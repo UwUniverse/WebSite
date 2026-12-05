@@ -287,5 +287,9 @@ export const upstreamManifestBranches = [
   {
     "text": "uwu-17.0",
     "file": "uwu-17.0"
+  },
+  {
+    "text": "uwu-17.2",
+    "file": "uwu-17.2"
   }
 ]
